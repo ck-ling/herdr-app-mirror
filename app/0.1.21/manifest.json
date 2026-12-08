@@ -1,0 +1,11 @@
+{
+  "version": "0.1.21",
+  "core_min": "0.1.11",
+  "notes": "Herdr 0.1.21",
+  "targets": {
+    "windows-x86_64": {
+      "url": "https://github.com/ck-ling/herdr-app-mirror/releases/download/v0.1.21/herdr-app-windows-x86_64.tar.gz",
+      "sha256": "f3aa46d831b820315c5df0a07be39cbe7e88adbc0c5fbd648ab3c357806621f1"
+    }
+  }
+}
